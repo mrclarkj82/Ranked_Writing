@@ -1,0 +1,380 @@
+[
+  {
+    "id": "ue-q1-a01",
+    "lessonId": "ue-q1-l01",
+    "title": "First Unreal Project Setup",
+    "skillFocus": [
+      "project creation",
+      "project naming",
+      "starter content",
+      "save location"
+    ],
+    "instructions": "Create a new Unreal Engine project using the class naming convention.",
+    "requiredSteps": [
+      "Open Unreal Engine.",
+      "Create a new project using the teacher-provided settings.",
+      "Name the project using the class naming convention.",
+      "Save the project in the correct location.",
+      "Open the project and confirm starter content is available."
+    ],
+    "submissionType": "screenshot",
+    "evidenceRequired": [
+      "Screenshot of the open Unreal project",
+      "Screenshot or written confirmation showing the correct project name"
+    ],
+    "rubric": [
+      {
+        "score": 4,
+        "description": "Complete, polished, and shows strong attention to naming, setup, and evidence."
+      },
+      {
+        "score": 3,
+        "description": "Complete and meets the stated requirements."
+      },
+      {
+        "score": 2,
+        "description": "Partially complete or missing required evidence."
+      },
+      {
+        "score": 1,
+        "description": "Attempted but not functional or unclear."
+      },
+      {
+        "score": 0,
+        "description": "Not submitted."
+      }
+    ],
+    "extensionChallenge": "Create a second test project using a different template and compare the starting assets.",
+    "reflectionPrompt": "What project setting seems most important to check before you start building?"
+  },
+  {
+    "id": "ue-q1-a02",
+    "lessonId": "ue-q1-l02",
+    "title": "Unreal Editor Interface Map",
+    "skillFocus": [
+      "interface identification",
+      "editor panels",
+      "workflow vocabulary"
+    ],
+    "instructions": "Create an interface map that identifies the main Unreal Editor panels and explains their purpose.",
+    "requiredSteps": [
+      "Open the Unreal project from Lesson 1.",
+      "Capture a screenshot of the editor interface.",
+      "Label at least five major editor areas.",
+      "Write one short purpose statement for each labeled area."
+    ],
+    "submissionType": "image-or-document",
+    "evidenceRequired": [
+      "Annotated screenshot of the Unreal Editor",
+      "Short explanation of at least five editor panels"
+    ],
+    "rubric": [
+      {
+        "score": 4,
+        "description": "Complete, polished, and shows strong attention to naming, setup, and evidence."
+      },
+      {
+        "score": 3,
+        "description": "Complete and meets the stated requirements."
+      },
+      {
+        "score": 2,
+        "description": "Partially complete or missing required evidence."
+      },
+      {
+        "score": 1,
+        "description": "Attempted but not functional or unclear."
+      },
+      {
+        "score": 0,
+        "description": "Not submitted."
+      }
+    ],
+    "extensionChallenge": "Add a second screenshot showing a selected object and identify which panels change.",
+    "reflectionPrompt": "Which editor panel do you expect to use most often, and why?"
+  },
+  {
+    "id": "ue-q1-a03",
+    "lessonId": "ue-q1-l03",
+    "title": "Viewport Navigation Checkpoints",
+    "skillFocus": [
+      "viewport navigation",
+      "camera movement",
+      "scene framing"
+    ],
+    "instructions": "Practice viewport movement and capture screenshots from required viewpoints.",
+    "requiredSteps": [
+      "Open the Lesson 1 Unreal project.",
+      "Practice orbiting, panning, zooming, and fly navigation.",
+      "Select an object and frame it in the viewport.",
+      "Capture the required checkpoint screenshots."
+    ],
+    "submissionType": "screenshot-set",
+    "evidenceRequired": [
+      "Front view screenshot",
+      "Side view screenshot",
+      "Overhead view screenshot",
+      "Close-up screenshot of a selected object"
+    ],
+    "rubric": [
+      {
+        "score": 4,
+        "description": "Complete, polished, and shows strong attention to naming, setup, and evidence."
+      },
+      {
+        "score": 3,
+        "description": "Complete and meets the stated requirements."
+      },
+      {
+        "score": 2,
+        "description": "Partially complete or missing required evidence."
+      },
+      {
+        "score": 1,
+        "description": "Attempted but not functional or unclear."
+      },
+      {
+        "score": 0,
+        "description": "Not submitted."
+      }
+    ],
+    "extensionChallenge": "Capture one cinematic screenshot that makes a simple object look interesting.",
+    "reflectionPrompt": "Which viewport movement was easiest, and which one needs more practice?"
+  },
+  {
+    "id": "ue-q1-a04",
+    "lessonId": "ue-q1-l04",
+    "title": "Transform Practice Scene",
+    "skillFocus": [
+      "move tool",
+      "rotate tool",
+      "scale tool",
+      "object arrangement"
+    ],
+    "instructions": "Arrange objects into a simple scene using move, rotate, and scale transforms.",
+    "requiredSteps": [
+      "Place at least five objects in the level.",
+      "Move each object into an intentional position.",
+      "Rotate at least two objects.",
+      "Scale at least two objects.",
+      "Capture a final screenshot and describe three transform choices."
+    ],
+    "submissionType": "screenshot-and-reflection",
+    "evidenceRequired": [
+      "Screenshot of a scene using at least five transformed objects",
+      "Short note describing three transform choices"
+    ],
+    "rubric": [
+      {
+        "score": 4,
+        "description": "Complete, polished, and shows strong attention to naming, setup, and evidence."
+      },
+      {
+        "score": 3,
+        "description": "Complete and meets the stated requirements."
+      },
+      {
+        "score": 2,
+        "description": "Partially complete or missing required evidence."
+      },
+      {
+        "score": 1,
+        "description": "Attempted but not functional or unclear."
+      },
+      {
+        "score": 0,
+        "description": "Not submitted."
+      }
+    ],
+    "extensionChallenge": "Use snapping to create a more precise object arrangement.",
+    "reflectionPrompt": "How did transforms help you make the scene feel intentional?"
+  },
+  {
+    "id": "ue-q3-a01",
+    "lessonId": "ue-q3-l01",
+    "title": "Quarter 3 Production Project Setup",
+    "skillFocus": [
+      "production setup",
+      "project organization",
+      "goal setting"
+    ],
+    "instructions": "Create the Quarter 3 production project and define a clear goal for the castle environment.",
+    "requiredSteps": [
+      "Create or open the teacher-approved Quarter 3 Unreal project.",
+      "Set up the required folder structure.",
+      "Capture evidence that the project opens correctly.",
+      "Write a short goal for the final castle environment."
+    ],
+    "submissionType": "screenshot-and-written-goal",
+    "evidenceRequired": [
+      "Screenshot of the new production project",
+      "Short written goal for the castle environment"
+    ],
+    "rubric": [
+      {
+        "score": 4,
+        "description": "Complete, polished, and shows strong attention to naming, setup, and evidence."
+      },
+      {
+        "score": 3,
+        "description": "Complete and meets the stated requirements."
+      },
+      {
+        "score": 2,
+        "description": "Partially complete or missing required evidence."
+      },
+      {
+        "score": 1,
+        "description": "Attempted but not functional or unclear."
+      },
+      {
+        "score": 0,
+        "description": "Not submitted."
+      }
+    ],
+    "extensionChallenge": "Create a production checklist for the next four class meetings.",
+    "reflectionPrompt": "What production habit will help you stay organized this quarter?"
+  },
+  {
+    "id": "ue-q3-a02",
+    "lessonId": "ue-q3-l02",
+    "title": "Castle Environment Plan",
+    "skillFocus": [
+      "environment planning",
+      "reference gathering",
+      "composition",
+      "scope control"
+    ],
+    "instructions": "Plan a fantasy castle environment using references, layout notes, and a clear focal point.",
+    "requiredSteps": [
+      "Collect visual references for terrain, castle forms, mood, and materials.",
+      "Sketch or block out a rough top-down layout.",
+      "Label the focal point, player path, and major environment zones.",
+      "Write a one-paragraph design intention."
+    ],
+    "submissionType": "planning-document",
+    "evidenceRequired": [
+      "Reference board or planning sketch",
+      "Annotated layout showing focal point, player path, and major environment features"
+    ],
+    "rubric": [
+      {
+        "score": 4,
+        "description": "Complete, polished, and shows strong attention to naming, setup, and evidence."
+      },
+      {
+        "score": 3,
+        "description": "Complete and meets the stated requirements."
+      },
+      {
+        "score": 2,
+        "description": "Partially complete or missing required evidence."
+      },
+      {
+        "score": 1,
+        "description": "Attempted but not functional or unclear."
+      },
+      {
+        "score": 0,
+        "description": "Not submitted."
+      }
+    ],
+    "extensionChallenge": "Add a second mood option and explain which version is stronger.",
+    "reflectionPrompt": "What part of your plan will be most important to keep within scope?"
+  },
+  {
+    "id": "ue-q3-a03",
+    "lessonId": "ue-q3-l03",
+    "title": "Third-Person Environment Setup",
+    "skillFocus": [
+      "third-person template",
+      "player testing",
+      "scale checking"
+    ],
+    "instructions": "Set up a third-person project foundation for an explorable castle environment.",
+    "requiredSteps": [
+      "Open or create the third-person Unreal project.",
+      "Confirm the player character can move in the level.",
+      "Create organized folders for maps, materials, meshes, and references.",
+      "Capture evidence of the player character and project organization."
+    ],
+    "submissionType": "screenshot",
+    "evidenceRequired": [
+      "Screenshot of the third-person character in the level",
+      "Screenshot of organized project folders"
+    ],
+    "rubric": [
+      {
+        "score": 4,
+        "description": "Complete, polished, and shows strong attention to naming, setup, and evidence."
+      },
+      {
+        "score": 3,
+        "description": "Complete and meets the stated requirements."
+      },
+      {
+        "score": 2,
+        "description": "Partially complete or missing required evidence."
+      },
+      {
+        "score": 1,
+        "description": "Attempted but not functional or unclear."
+      },
+      {
+        "score": 0,
+        "description": "Not submitted."
+      }
+    ],
+    "extensionChallenge": "Place three simple scale-reference objects near the player character.",
+    "reflectionPrompt": "What did the player character reveal about the size of your environment?"
+  },
+  {
+    "id": "ue-q3-a04",
+    "lessonId": "ue-q3-l04",
+    "title": "Castle Landscape Blockout",
+    "skillFocus": [
+      "landscape blockout",
+      "terrain shape",
+      "player path",
+      "composition"
+    ],
+    "instructions": "Block out the main landscape forms for the castle world before adding detailed assets.",
+    "requiredSteps": [
+      "Create the basic landscape area.",
+      "Sculpt major terrain forms.",
+      "Mark a clear castle placement area.",
+      "Shape at least one player path.",
+      "Capture overhead and player-view screenshots."
+    ],
+    "submissionType": "screenshot-set",
+    "evidenceRequired": [
+      "Overhead screenshot of the terrain blockout",
+      "Player-view screenshot showing the planned castle placement"
+    ],
+    "rubric": [
+      {
+        "score": 4,
+        "description": "Complete, polished, and shows strong attention to naming, setup, and evidence."
+      },
+      {
+        "score": 3,
+        "description": "Complete and meets the stated requirements."
+      },
+      {
+        "score": 2,
+        "description": "Partially complete or missing required evidence."
+      },
+      {
+        "score": 1,
+        "description": "Attempted but not functional or unclear."
+      },
+      {
+        "score": 0,
+        "description": "Not submitted."
+      }
+    ],
+    "extensionChallenge": "Create two alternative path shapes and compare which one guides the player better.",
+    "reflectionPrompt": "What part of your blockout most clearly communicates the environment's direction?"
+  }
+]
+
