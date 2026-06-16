@@ -1,0 +1,397 @@
+[
+  {
+    "id": "ue-q1-l01",
+    "quarter": "Q1",
+    "unit": "Unreal Foundations",
+    "lessonNumber": 1,
+    "title": "Creating Your First Unreal Project",
+    "status": "draft",
+    "video": {
+      "source": "Unreal Engine 5 Beginner Tutorial",
+      "start": "00:00:00",
+      "end": "00:03:47",
+      "url": ""
+    },
+    "learningTarget": "I can create and save a new Unreal Engine project using the correct class settings.",
+    "bellRinger": {
+      "type": "short-response",
+      "prompt": "What kinds of digital worlds have you seen in games, movies, architecture, or VR?"
+    },
+    "vocabulary": [
+      {
+        "term": "Unreal Engine",
+        "definition": "A real-time 3D creation tool used for games, film, visualization, and interactive media."
+      },
+      {
+        "term": "Starter Content",
+        "definition": "A set of sample assets that can be included when creating a new Unreal project."
+      }
+    ],
+    "slides": {
+      "title": "Lesson 01 - Creating Your First Unreal Project",
+      "url": "",
+      "status": "not-created"
+    },
+    "assignment": {
+      "id": "ue-q1-a01",
+      "title": "First Unreal Project Setup",
+      "submissionType": "screenshot",
+      "evidenceRequired": [
+        "Screenshot of the open Unreal project",
+        "Screenshot or written confirmation showing the correct project name"
+      ]
+    },
+    "exitTicket": "What setting should be enabled if we want starter assets available in the project?",
+    "tags": [
+      "setup",
+      "project-creation",
+      "unreal-basics"
+    ]
+  },
+  {
+    "id": "ue-q1-l02",
+    "quarter": "Q1",
+    "unit": "Unreal Foundations",
+    "lessonNumber": 2,
+    "title": "Unreal Interface Tour",
+    "status": "draft",
+    "video": {
+      "source": "Unreal Engine 5 Beginner Tutorial",
+      "start": "00:03:48",
+      "end": "00:10:00",
+      "url": ""
+    },
+    "learningTarget": "I can identify the main areas of the Unreal Editor and explain what they are used for.",
+    "bellRinger": {
+      "type": "short-response",
+      "prompt": "Which software interface has felt the most complicated to you, and why?"
+    },
+    "vocabulary": [
+      {
+        "term": "Viewport",
+        "definition": "The main editor area where a creator views and works inside the 3D scene."
+      },
+      {
+        "term": "Outliner",
+        "definition": "The panel that lists the actors and objects currently placed in the level."
+      }
+    ],
+    "slides": {
+      "title": "Lesson 02 - Unreal Interface Tour",
+      "url": "",
+      "status": "not-created"
+    },
+    "assignment": {
+      "id": "ue-q1-a02",
+      "title": "Unreal Editor Interface Map",
+      "submissionType": "image-or-document",
+      "evidenceRequired": [
+        "Annotated screenshot of the Unreal Editor",
+        "Short explanation of at least five editor panels"
+      ]
+    },
+    "exitTicket": "Which panel would you use to change settings for a selected object?",
+    "tags": [
+      "interface",
+      "editor-panels",
+      "unreal-basics"
+    ]
+  },
+  {
+    "id": "ue-q1-l03",
+    "quarter": "Q1",
+    "unit": "Unreal Foundations",
+    "lessonNumber": 3,
+    "title": "Viewport Navigation",
+    "status": "draft",
+    "video": {
+      "source": "Unreal Engine 5 Beginner Tutorial",
+      "start": "00:10:01",
+      "end": "00:16:00",
+      "url": ""
+    },
+    "learningTarget": "I can move through the viewport using mouse and keyboard controls.",
+    "bellRinger": {
+      "type": "short-response",
+      "prompt": "Why might 3D navigation feel different from moving around a 2D design tool?"
+    },
+    "vocabulary": [
+      {
+        "term": "Orbit",
+        "definition": "A viewport movement that rotates the view around a point or selected object."
+      },
+      {
+        "term": "Camera Speed",
+        "definition": "A setting that controls how quickly the editor camera moves through the scene."
+      }
+    ],
+    "slides": {
+      "title": "Lesson 03 - Viewport Navigation",
+      "url": "",
+      "status": "not-created"
+    },
+    "assignment": {
+      "id": "ue-q1-a03",
+      "title": "Viewport Navigation Checkpoints",
+      "submissionType": "screenshot-set",
+      "evidenceRequired": [
+        "Front view screenshot",
+        "Side view screenshot",
+        "Overhead view screenshot",
+        "Close-up screenshot of a selected object"
+      ]
+    },
+    "exitTicket": "What viewport control helps you quickly focus on a selected object?",
+    "tags": [
+      "viewport",
+      "navigation",
+      "camera-control"
+    ]
+  },
+  {
+    "id": "ue-q1-l04",
+    "quarter": "Q1",
+    "unit": "Unreal Foundations",
+    "lessonNumber": 4,
+    "title": "Moving, Rotating, and Scaling Objects",
+    "status": "draft",
+    "video": {
+      "source": "Unreal Engine 5 Beginner Tutorial",
+      "start": "00:16:01",
+      "end": "00:24:00",
+      "url": ""
+    },
+    "learningTarget": "I can use move, rotate, and scale tools to arrange objects in a simple 3D scene.",
+    "bellRinger": {
+      "type": "short-response",
+      "prompt": "What is the difference between moving an object and changing the camera view?"
+    },
+    "vocabulary": [
+      {
+        "term": "Transform",
+        "definition": "The position, rotation, and scale values that define how an object exists in 3D space."
+      },
+      {
+        "term": "Gizmo",
+        "definition": "The visual control used to move, rotate, or scale selected objects in the viewport."
+      }
+    ],
+    "slides": {
+      "title": "Lesson 04 - Moving, Rotating, and Scaling Objects",
+      "url": "",
+      "status": "not-created"
+    },
+    "assignment": {
+      "id": "ue-q1-a04",
+      "title": "Transform Practice Scene",
+      "submissionType": "screenshot-and-reflection",
+      "evidenceRequired": [
+        "Screenshot of a scene using at least five transformed objects",
+        "Short note describing three transform choices"
+      ]
+    },
+    "exitTicket": "Which transform tool changes an object's size?",
+    "tags": [
+      "transforms",
+      "scene-building",
+      "object-placement"
+    ]
+  },
+  {
+    "id": "ue-q3-l01",
+    "quarter": "Q3",
+    "unit": "Castle Environment Production",
+    "lessonNumber": 1,
+    "title": "Unreal Reboot and Production Expectations",
+    "status": "draft",
+    "video": {
+      "source": "Unreal Engine 5 Beginner Tutorial",
+      "start": "TBD",
+      "end": "TBD",
+      "url": ""
+    },
+    "learningTarget": "I can reopen Unreal confidently and describe the production expectations for the castle environment.",
+    "bellRinger": {
+      "type": "short-response",
+      "prompt": "What Unreal skill from Quarter 1 do you remember most clearly?"
+    },
+    "vocabulary": [
+      {
+        "term": "Production Project",
+        "definition": "A larger project planned and organized for a finished creative outcome."
+      },
+      {
+        "term": "Scope",
+        "definition": "The planned size and complexity of a project based on available time and resources."
+      }
+    ],
+    "slides": {
+      "title": "Lesson 01 - Unreal Reboot and Production Expectations",
+      "url": "",
+      "status": "not-created"
+    },
+    "assignment": {
+      "id": "ue-q3-a01",
+      "title": "Quarter 3 Production Project Setup",
+      "submissionType": "screenshot-and-written-goal",
+      "evidenceRequired": [
+        "Screenshot of the new production project",
+        "Short written goal for the castle environment"
+      ]
+    },
+    "exitTicket": "What is one production habit that will help you finish a large environment?",
+    "tags": [
+      "production",
+      "project-setup",
+      "castle-environment"
+    ]
+  },
+  {
+    "id": "ue-q3-l02",
+    "quarter": "Q3",
+    "unit": "Castle Environment Production",
+    "lessonNumber": 2,
+    "title": "Environment Planning",
+    "status": "draft",
+    "video": {
+      "source": "Unreal Engine 5 Beginner Tutorial",
+      "start": "TBD",
+      "end": "TBD",
+      "url": ""
+    },
+    "learningTarget": "I can plan a fantasy environment using references, mood, and playable space goals.",
+    "bellRinger": {
+      "type": "short-response",
+      "prompt": "What makes a fantasy location feel believable?"
+    },
+    "vocabulary": [
+      {
+        "term": "Reference Board",
+        "definition": "A collection of images and notes used to guide visual design choices."
+      },
+      {
+        "term": "Focal Point",
+        "definition": "The main area or object that should draw the viewer's attention first."
+      }
+    ],
+    "slides": {
+      "title": "Lesson 02 - Environment Planning",
+      "url": "",
+      "status": "not-created"
+    },
+    "assignment": {
+      "id": "ue-q3-a02",
+      "title": "Castle Environment Plan",
+      "submissionType": "planning-document",
+      "evidenceRequired": [
+        "Reference board or planning sketch",
+        "Annotated layout showing focal point, player path, and major environment features"
+      ]
+    },
+    "exitTicket": "What is the main focal point of your planned environment?",
+    "tags": [
+      "planning",
+      "reference",
+      "environment-design"
+    ]
+  },
+  {
+    "id": "ue-q3-l03",
+    "quarter": "Q3",
+    "unit": "Castle Environment Production",
+    "lessonNumber": 3,
+    "title": "Third-Person Project Setup",
+    "status": "draft",
+    "video": {
+      "source": "Unreal Engine 5 Beginner Tutorial",
+      "start": "TBD",
+      "end": "TBD",
+      "url": ""
+    },
+    "learningTarget": "I can set up a third-person Unreal project for an explorable environment.",
+    "bellRinger": {
+      "type": "short-response",
+      "prompt": "How does adding a player character change environment design?"
+    },
+    "vocabulary": [
+      {
+        "term": "Third-Person Template",
+        "definition": "An Unreal project template that includes a controllable character and camera setup."
+      },
+      {
+        "term": "Player Scale",
+        "definition": "The relative size of objects and spaces compared with the player character."
+      }
+    ],
+    "slides": {
+      "title": "Lesson 03 - Third-Person Project Setup",
+      "url": "",
+      "status": "not-created"
+    },
+    "assignment": {
+      "id": "ue-q3-a03",
+      "title": "Third-Person Environment Setup",
+      "submissionType": "screenshot",
+      "evidenceRequired": [
+        "Screenshot of the third-person character in the level",
+        "Screenshot of organized project folders"
+      ]
+    },
+    "exitTicket": "Why is player scale important when building a castle environment?",
+    "tags": [
+      "third-person",
+      "player-scale",
+      "project-setup"
+    ]
+  },
+  {
+    "id": "ue-q3-l04",
+    "quarter": "Q3",
+    "unit": "Castle Environment Production",
+    "lessonNumber": 4,
+    "title": "Landscape Blockout",
+    "status": "draft",
+    "video": {
+      "source": "Unreal Engine 5 Beginner Tutorial",
+      "start": "TBD",
+      "end": "TBD",
+      "url": ""
+    },
+    "learningTarget": "I can block out the main terrain shapes for a fantasy castle environment.",
+    "bellRinger": {
+      "type": "short-response",
+      "prompt": "What paths should a player be able to follow through your world?"
+    },
+    "vocabulary": [
+      {
+        "term": "Blockout",
+        "definition": "A rough early version of a level used to test scale, layout, and composition."
+      },
+      {
+        "term": "Landscape",
+        "definition": "Unreal's terrain system for creating sculpted outdoor environments."
+      }
+    ],
+    "slides": {
+      "title": "Lesson 04 - Landscape Blockout",
+      "url": "",
+      "status": "not-created"
+    },
+    "assignment": {
+      "id": "ue-q3-a04",
+      "title": "Castle Landscape Blockout",
+      "submissionType": "screenshot-set",
+      "evidenceRequired": [
+        "Overhead screenshot of the terrain blockout",
+        "Player-view screenshot showing the planned castle placement"
+      ]
+    },
+    "exitTicket": "What part of your blockout should guide the player's eye first?",
+    "tags": [
+      "landscape",
+      "blockout",
+      "environment-design"
+    ]
+  }
+]
+

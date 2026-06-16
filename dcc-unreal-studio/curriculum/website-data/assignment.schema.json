@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dcc-unreal-studio.local/schemas/assignment.schema.json",
+  "title": "DCC Unreal Studio Assignment Seed",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "lessonId",
+      "title",
+      "skillFocus",
+      "instructions",
+      "requiredSteps",
+      "submissionType",
+      "evidenceRequired",
+      "rubric",
+      "extensionChallenge",
+      "reflectionPrompt"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^ue-q[13]-a[0-9]{2}$"
+      },
+      "lessonId": {
+        "type": "string",
+        "pattern": "^ue-q[13]-l[0-9]{2}$"
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "skillFocus": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "instructions": {
+        "type": "string",
+        "minLength": 1
+      },
+      "requiredSteps": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "submissionType": {
+        "type": "string",
+        "minLength": 1
+      },
+      "evidenceRequired": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "rubric": {
+        "type": "array",
+        "minItems": 5,
+        "items": {
+          "type": "object",
+          "required": [
+            "score",
+            "description"
+          ],
+          "properties": {
+            "score": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "extensionChallenge": {
+        "type": "string"
+      },
+      "reflectionPrompt": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}
+

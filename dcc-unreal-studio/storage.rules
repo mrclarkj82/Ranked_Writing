@@ -1,0 +1,11 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Phase 1 placeholder: replace these deny-all rules when assignment uploads are implemented.
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}
+
